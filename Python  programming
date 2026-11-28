@@ -1,6 +1,26 @@
+#addition.py
+
 a = int(input("Enter first number: "))
 b = int(input("Enter second number: "))
 
 result = a + b
 
 print("Addition =", result)
+
+
+#even_odd.py
+
+num = int(input("Enter a number: "))
+
+if num % 2 == 0:
+    print("Even Number")
+else:
+    print("Odd Number")
+
+
+#multiplication.py
+
+num = int(input("Enter a number: "))
+
+for i in range(1, 11):
+    print(num, "x", i, "=", num * i)
